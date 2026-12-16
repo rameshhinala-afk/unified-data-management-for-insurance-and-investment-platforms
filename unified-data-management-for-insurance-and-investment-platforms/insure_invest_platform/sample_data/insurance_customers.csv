@@ -1,0 +1,5 @@
+customer_ref,name,email,birth_date
+INS1,Asha Rao,asha.rao@example.com,1988-04-12
+INS2,Ben Carter,ben.carter@example.com,1975-09-30
+INS3,Chen Li,chen.li@example.com,1992-01-05
+INS4,Diana Gomez,diana.g@example.com,1969-11-21

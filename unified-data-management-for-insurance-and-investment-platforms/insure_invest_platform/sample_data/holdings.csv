@@ -1,0 +1,7 @@
+client_id,asset,asset_class,units,price
+INV1,Global Equity Fund,Equity,400,52.50
+INV1,Government Bond Fund,Bond,100,101.20
+INV2,Tech Stock ETF,Equity,900,110.00
+INV2,Cash Account,Cash,5000,1.00
+INV3,Index Fund,Equity,150,80.00
+INV4,Corporate Bond Fund,Bond,300,98.40

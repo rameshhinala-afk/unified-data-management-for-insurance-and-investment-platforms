@@ -1,0 +1,6 @@
+policy_no,customer_ref,type,cover_amount,annual_premium,renewal_date
+P100,INS1,Life,500000,6200,2027-01-05
+P101,INS1,Health,20000,900,2027-06-10
+P102,INS2,Motor,30000,750,2026-12-28
+P103,INS3,Health,15000,700,2027-03-15
+P104,INS4,Life,250000,4100,2027-08-01

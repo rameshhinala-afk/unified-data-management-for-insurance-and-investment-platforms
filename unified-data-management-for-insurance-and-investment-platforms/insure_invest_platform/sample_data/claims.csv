@@ -1,0 +1,5 @@
+claim_no,policy_no,amount,status
+C1,P101,1200,Paid
+C2,P102,4800,Open
+C3,P103,300,Rejected
+C4,P999,100,Open
